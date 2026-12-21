@@ -1506,6 +1506,7 @@ unauthenticated request. Each entry says which.
   </details>
 
 - **Record a short video update of the agent's work** with [mainframe](https://github.com/mainframecomputer/mainframe-plugins) by [Mainframe](https://mainframe.app/). 12★.
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
   Also packaged for Claude Code and Codex · OAuth sign-in.
 
   <details>
