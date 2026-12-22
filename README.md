@@ -2407,6 +2407,18 @@ unauthenticated request. Each entry says which.
   </details>
 
 
+- **Draft and schedule social posts from your media library** with [sofia](https://github.com/badjilounes/sofia-cursor-plugin) by [BADJI DIGITAL SERVICES](https://www.sofia-post.com/). The plugin is free. The hosted service requires a Sofia account and offers a free trial and paid plans. 0★, MIT.
+  Cursor only · OAuth sign-in.
+
+  <details>
+  <summary>Install</summary>
+
+  ```text
+  git clone https://github.com/badjilounes/sofia-cursor-plugin.git ~/.cursor/plugins/local/sofia
+  ```
+
+  </details>
+
 ### Build your own Cursor plugin
 
 - **Scaffold a plugin and validate it before you submit** with [create-plugin](https://github.com/cursor/plugins/tree/HEAD/create-plugin) by [Cursor](https://cursor.com/). Scaffold and validate new agent plugins. 5,031★.
