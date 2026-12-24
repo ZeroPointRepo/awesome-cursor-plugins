@@ -2212,6 +2212,23 @@ unauthenticated request. Each entry says which.
 
   </details>
 
+- **Run evidence-based clinical calculators, drug checks, and health literacy tools** with [health-vietnam](https://github.com/healthvietnam/healthvietnam.com) by [Health Vietnam](https://healthvietnam.com). 60 clinical calculators, 52 evidence-based health quizzes across 28 specialties, 5 installable Agent Skills, and 134,700+ Vietnam medical facilities via zero-auth remote MCP, plus Zero-PHI client-side computation for educational reference only. 7★, CC-BY-4.0.
+  Also packaged for Claude Code · No sign-in.
+
+  <details>
+  <summary>Install</summary>
+
+  Paste this in your browser's address bar, or into any link field, to add the server:
+
+  ```text
+  cursor://anysphere.cursor-deeplink/mcp/install?name=health-vietnam&config=eyJ1cmwiOiJodHRwczovL2hlYWx0aHZpZXRuYW0uY29tL21jcCJ9
+  ```
+
+  Or clone the repo into `~/.cursor/plugins/local/` and reload the window. Free public reference at
+  [healthvietnam.com](https://healthvietnam.com).
+
+  </details>
+
 
 ### Travel and spend
 
